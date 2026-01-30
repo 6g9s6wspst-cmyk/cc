@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>新媒体运营岗位工作汇报</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.8/dist/chart.umd.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.2.0/dist/chartjs-plugin-datalabels.min.js"></script>
+    <style>
+        /* 自定义样式增强排版质感 */
+        .section-title {
+            position: relative;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 60px;
+            height: 3px;
+            background-color: #2563eb;
+        }
+        .priority-tag {
+            display: inline-block;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+        /* 手机端表格优化 */
+        .mobile-table {
+            min-width: 500px;
+        }
+        /* 响应式图表高度 */
+        @media (max-width: 768px) {
+            .chart-container {
+                height: 280px !important;
+            }
+            .chart-container-lg {
+                height: 320px !important;
+            }
+        }
+        @media (min-width: 769px) {
+            .chart-container {
+                height: 300px !important;
+            }
+            .chart-container-lg {
+                height: 400px !important;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans text-gray-800">
+    <!-- 封面/标题区 - 手机端优化内边距和字体 -->
+    <header class="bg-gradient-to-r from-blue-700 to-blue-500 text-white py-8 mb-6 shadow-lg">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-3">新媒体运营岗位工作汇报</h1>
+            <p class="text-lg md:text-xl text-blue-100 mb-2">2025 年度 | 数据驱动·合规转型·稳健发展</p>
+            <div class="text-sm text-blue-200 flex flex-wrap justify-center gap-4 mt-3">
+                <span class="flex items-center justify-center mb-2"><i class="fas fa-user mr-2"></i>汇报人：方小雅</span>
+                <span class="flex items-center justify-center mb-2"><i class="fas fa-calendar mr-2"></i>时间：2025.5.19-2025.12.31</span>
+                <span class="flex items-center justify-center mb-2"><i class="fas fa-department-store mr-2"></i>所属部门：运营部</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 pb-12">
+        <!-- 第一板块：工作量化（实际工作产出）- 手机端优化内边距 -->
+        <section class="bg-white rounded-xl shadow-md p-4 md:p-6 lg:p-8 mb-8">
+            <h2 class="section-title text-xl md:text-2xl font-bold text-gray-800">一、工作量化：核心内容产出</h2>
+            
+            <!-- 产出数据表格 - 手机端横向滚动 -->
+            <div class="mb-6 overflow-x-auto">
+                <table class="mobile-table w-full border-collapse">
+                    <thead>
+                        <tr class="bg-blue-50 text-left">
+                            <th class="px-3 py-2 md:px-4 md:py-3 border border-gray-200 font-semibold text-sm md:text-base">内容类型</th>
+                            <th class="px-3 py-2 md:px-4 md:py-3 border border-gray-200 font-semibold text-sm md:text-base">年度产出数量</th>
+                            <th class="px-3 py-2 md:px-4 md:py-3 border border-gray-200 font-semibold text-sm md:text-base">备注说明</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="hover:bg-gray-50">
+                            <td class="px-3 py-2 md:px-4 md:py-3 border border-gray-200 font-medium text-sm md:text-base">视频</td>
+                            <td class="px-3 py-2 md:px-4 md:py-3 border border-gray-200 text-sm md:text-base">215条</td>
+                            <td class="px-3 py-2 md:px-4 md:py-3 border border-gray-200 text-gray-600 text-sm md:text-base">主要发布于抖音、视频号等短视频平台（含网销部口播视频）</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="px-3 py-2 md:px-4 md:py-3 border border-gray-200 font-medium text-sm md:text-base">图文</td>
+                            <td class="px-3 py-2 md:px-4 md:py-3 border border-gray-200 text-sm md:text-base">146篇</td>
+                            <td class="px-3 py-2 md:px-4 md:py-3 border border-gray-200 text-gray-600 text-sm md:text-base">主要发布于小红书平台，核心获客素材</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="px-3 py-2 md:px-4 md:py-3 border border-gray-200 font-medium text-sm md:text-base">口播脚本</td>
+                            <td class="px-3 py-2 md:px-4 md:py-3 border border-gray-200 text-sm md:text-base">134篇</td>
+                            <td class="px-3 py-2 md:px-4 md:py-3 border border-gray-200 text-gray-600 text-sm md:text-base">专供网销部口播视频录制使用</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="px-3 py-2 md:px-4 md:py-3 border border-gray-200 font-medium text-sm md:text-base">公众号推文</td>
+                            <td class="px-3 py-2 md:px-4 md:py-3 border border-gray-200 text-sm md:text-base">39篇</td>
+                            <td class="px-3 py-2 md:px-4 md:py-3 border border-gray-200 text-gray-600 text-sm md:text-base">补充私域内容触达场景</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="px-3 py-2 md:px-4 md:py-3 border border-gray-200 font-medium text-sm md:text-base">宣传图片</td>
+                            <td class="px-3 py-2 md:px-4 md:py-3 border border-gray-200 text-sm md:text-base">48张</td>
+                            <td class="px-3 py-2 md:px-4 md:py-3 border border-gray-200 text-gray-600 text-sm md:text-base">活动海报、商品主图/详情页等视觉素材</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- 产出数据可视化（横向条形图）- 响应式高度 -->
+            <div class="chart-container h-80 mb-4">
+                <canvas id="contentOutputChart"></canvas>
+            </div>
+        </section>
+
+        <!-- 第二板块：结果指标（数据洞察与问题分析）- 手机端优化网格布局 -->
+        <section class="bg-white rounded-xl shadow-md p-4 md:p-6 lg:p-8 mb-8">
+            <h2 class="section-title text-xl md:text-2xl font-bold text-gray-800">二、结果指标：数据洞察与核心问题分析</h2>
+            <p class="text-gray-600 mb-4 text-sm md:text-base">以下结果指标不含暂未反馈数据</p>
+            
+            <!-- 核心指标卡片 - 手机端1列，平板2列，电脑5列 -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 mb-6">
+                <div class="bg-white rounded-xl shadow-md p-4 border-l-4 border-blue-500 hover:shadow-lg transition-shadow">
+                    <div class="flex items-center justify-between">
+                        <div>
+                            <p class="text-gray-600 text-xs md:text-sm font-medium">总线索量</p>
+                            <p class="text-2xl md:text-3xl font-bold text-gray-800" id="totalLeads">65</p>
+                        </div>
+                        <div class="bg-blue-100 p-2 md:p-3 rounded-full">
+                            <i class="fas fa-users text-blue-600 text-lg md:text-xl"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md p-4 border-l-4 border-green-500 hover:shadow-lg transition-shadow">
+                    <div class="flex items-center justify-between">
+                        <div>
+                            <p class="text-gray-600 text-xs md:text-sm font-medium">成交线索</p>
+                            <p class="text-2xl md:text-3xl font-bold text-gray-800" id="totalDeals">30</p>
+                        </div>
+                        <div class="bg-green-100 p-2 md:p-3 rounded-full">
+                            <i class="fas fa-handshake text-green-600 text-lg md:text-xl"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md p-4 border-l-4 border-orange-500 hover:shadow-lg transition-shadow">
+                    <div class="flex items-center justify-between">
+                        <div>
+                            <p class="text-gray-600 text-xs md:text-sm font-medium">暂未填写线索</p>
+                            <p class="text-2xl md:text-3xl font-bold text-gray-800" id="unfilledLeads">6</p>
+                        </div>
+                        <div class="bg-orange-100 p-2 md:p-3 rounded-full">
+                            <i class="fas fa-clipboard-question text-orange-600 text-lg md:text-xl"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md p-4 border-l-4 border-yellow-500 hover:shadow-lg transition-shadow">
+                    <div class="flex items-center justify-between">
+                        <div>
+                            <p class="text-gray-600 text-xs md:text-sm font-medium">成交率</p>
+                            <p class="text-2xl md:text-3xl font-bold text-gray-800" id="conversionRate">46.2%</p>
+                        </div>
+                        <div class="bg-yellow-100 p-2 md:p-3 rounded-full">
+                            <i class="fas fa-percentage text-yellow-600 text-lg md:text-xl"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md p-4 border-l-4 border-purple-500 hover:shadow-lg transition-shadow">
+                    <div class="flex items-center justify-between">
+                        <div>
+                            <p class="text-gray-600 text-xs md:text-sm font-medium">总成交金额</p>
+                            <p class="text-2xl md:text-3xl font-bold text-gray-800" id="totalAmount">¥4,110</p>
+                        </div>
+                        <div class="bg-purple-100 p-2 md:p-3 rounded-full">
+                            <i class="fas fa-coins text-purple-600 text-lg md:text-xl"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 图表区域 - 手机端1列布局 -->
+            <div class="mb-6">
+                <!-- 第一排：渠道分析 + 未成交原因 - 手机端1列 -->
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
+                    <!-- 1. 渠道分析柱状图 -->
+                    <div class="bg-gray-50 rounded-xl p-4 h-full">
+                        <h3 class="text-lg md:text-xl font-bold text-gray-800 mb-4 flex items-center">
+                            <i class="fas fa-chart-bar mr-2 md:mr-3 text-blue-600"></i>各渠道线索量与成交数
+                        </h3>
+                        <div class="chart-container">
+                            <canvas id="channelChart"></canvas>
+                        </div>
+                    </div>
+
+                    <!-- 2. 未成交原因环形图 -->
+                    <div class="bg-gray-50 rounded-xl p-4 h-full">
+                        <h3 class="text-lg md:text-xl font-bold text-gray-800 mb-4 flex items-center">
+                            <i class="fas fa-exclamation-triangle mr-2 md:mr-3 text-orange-600"></i>未成交原因分析
+                        </h3>
+                        <div class="chart-container">
+                            <canvas id="lostChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 第二排：项目分析 -->
+                <div class="grid grid-cols-1 gap-6 mb-6">
+                    <div class="bg-gray-50 rounded-xl p-4">
+                        <h3 class="text-lg md:text-xl font-bold text-gray-800 mb-4 flex items-center">
+                            <i class="fas fa-chart-column mr-2 md:mr-3 text-purple-600"></i>项目类型分析
+                        </h3>
+                        <div class="chart-container-lg">
+                            <canvas id="projectChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 第三排：时间趋势 -->
+                <div class="grid grid-cols-1 gap-6 mb-6">
+                    <div class="bg-gray-50 rounded-xl p-4">
+                        <h3 class="text-lg md:text-xl font-bold text-gray-800 mb-4 flex items-center">
+                            <i class="fas fa-chart-line mr-2 md:mr-3 text-red-600"></i>时间趋势分析
+                        </h3>
+                        <div class="chart-container-lg">
+                            <canvas id="timeChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 1. 客资转化核心发现 - 手机端优化内边距和字体 -->
+            <div class="mb-6">
+                <h3 class="text-lg md:text-xl font-semibold text-gray-700 mb-3 flex items-center">
+                    <i class="fas fa-exchange-alt mr-2 md:mr-3 text-blue-600"></i>1. 客资转化核心发现
+                </h3>
+                <div class="bg-blue-50 rounded-lg p-4 space-y-3 text-sm md:text-base">
+                    <div>
+                        <p class="font-medium text-gray-800">渠道效能对比：</p>
+                        <p class="text-gray-600 pl-3 md:pl-4">小红书是上半年核心获客渠道，贡献约69%线索总量，但成交转化率中等；抖音线索量少，但成交率与客单价双高；微信渠道（公众号/视频号）线索量与转化率均未达预期。</p>
+                    </div>
+                    <div>
+                        <p class="font-medium text-gray-800">项目表现分析：</p>
+                        <p class="text-gray-600 pl-3 md:pl-4">“论文”类项目客单价最高，是前期营收核心；“刷课”“网课”类需求大、成交率高，但客单价偏低，属于走量型项目。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. 核心问题归因 -->
+            <div>
+                <h3 class="text-lg md:text-xl font-semibold text-gray-700 mb-3 flex items-center">
+                    <i class="fas fa-exclamation-triangle mr-2 md:mr-3 text-orange-600"></i>2. 核心问题归因：线索量急剧下滑分析
+                </h3>
+                <div class="bg-orange-50 rounded-lg p-4 text-gray-600 space-y-2 text-sm md:text-base">
+                    <p class="font-medium text-gray-800">自2025年9月起，线索总量出现断崖式下跌，核心原因为<span class="text-orange-700 font-semibold">外部不可控的政策与平台环境剧变：</span></p>
+                    <ul class="pl-5 md:pl-6 list-disc space-y-2">
+                        <li><span class="font-medium text-gray-800">政策与平台打击：</span>国家及各平台（尤以小红书为甚）<b>自9月起将“论文辅导”类内容列为重点治理对象，严禁任何无资质宣传 （常规科普内容亦为违规）</b>，导致论文项目无法推广，内容大量限流、下架，账号被波及封禁。</li>
+                        <li><span class="font-medium text-gray-800">主渠道严重萎缩：</span>过度依赖的小红书主阵地流量近乎失效，抖音渠道账号被封禁过，流量一般，导流站外等敏感词易判违规，微信公众号视频号线索量一般，整体线索池枯竭。</li>
+                        <li><span class="font-medium text-gray-800">主业务模式存在风险：</span>论文辅导相关政策收紧，线上宣传打击严重。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 第三板块：工作亮点与不足 - 手机端1列布局 -->
+        <section class="bg-white rounded-xl shadow-md p-4 md:p-6 lg:p-8 mb-8">
+            <h2 class="section-title text-xl md:text-2xl font-bold text-gray-800">三、工作复盘：亮点与不足</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- 亮点 -->
+                <div class="bg-green-50 rounded-lg p-4">
+                    <h3 class="text-lg md:text-xl font-semibold text-green-700 mb-3 flex items-center">
+                        <i class="fas fa-star mr-2 md:mr-3"></i>工作亮点
+                    </h3>
+                    <ol class="pl-5 md:pl-6 list-decimal space-y-2 text-gray-600 text-sm md:text-base">
+                        <li>
+                            <span class="font-medium text-gray-800">内容生产力稳定：</span>
+                            <p>搭建标准化内容产出流程，保障抖音、小红书、微信等多平台基础内容供给，未出现断更、供给不足问题。</p>
+                        </li>
+                        <li>
+                            <span class="font-medium text-gray-800">数据分析深化：</span>
+                            <p>初步建立线索来源、转化归因分析模型，清晰量化各渠道/项目的真实效能，为决策提供数据支撑。</p>
+                        </li>
+                        <li>
+                            <span class="font-medium text-gray-800">风险快速识别：</span>
+                            <p>通过线索数据异常下滑及时定位外部政策风险，为业务调整争取了关键反应时间。</p>
+                        </li>
+                    </ol>
+                </div>
+
+                <!-- 不足与反思 -->
+                <div class="bg-red-50 rounded-lg p-4">
+                    <h3 class="text-lg md:text-xl font-semibold text-red-700 mb-3 flex items-center">
+                        <i class="fas fa-times-circle mr-2 md:mr-3"></i>不足与反思
+                    </h3>
+                    <ol class="pl-5 md:pl-6 list-decimal space-y-2 text-gray-600 text-sm md:text-base">
+                        <li>
+                            <span class="font-medium text-gray-800">账号业务混乱：</span>
+                            <p>之前账号未作业务区分，接手后并没有明确这块规划，导致论文辅导业务被平台打击，账号被全部波及封禁</p>
+                        </li>
+                        <li>
+                            <span class="font-medium text-gray-800">渠道结构单一：</span>
+                            <p>流量过度集中于小红书平台，未提前布局多渠道获客体系，缺乏流量护城河。</p>
+                        </li>
+                        <li>
+                            <span class="font-medium text-gray-800">缺乏标准化应对流程：</span>
+                            <p>对于平台认证要求变化及突发封禁问题，未能形成快速响应与解决的标准流程。</p>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- 第四板块：亟需处理的问题与支持需求 - 手机端表格优化 -->
+        <section class="bg-white rounded-xl shadow-md p-4 md:p-6 lg:p-8 mb-8">
+            <h2 class="section-title text-xl md:text-2xl font-bold text-gray-800">四、紧急事项：待解决问题与支持需求</h2>
+            
+            <p class="text-gray-600 mb-4 text-sm md:text-base">为应对当前业务危机、推动合规转型，需优先推进以下事项：</p>
+            
+            <div class="overflow-x-auto">
+                <table class="mobile-table w-full border-collapse">
+                    <thead>
+                        <tr class="bg-blue-50 text-left">
+                            <th class="px-3 py-2 md:px-4 md:py-3 border border-gray-200 font-semibold text-sm md:text-base">优先级</th>
+                            <th class="px-3 py-2 md:px-4 md:py-3 border border-gray-200 font-semibold text-sm md:text-base">事项名称</th>
+                            <th class="px-3 py-2 md:px-4 md:py-3 border border-gray-200 font-semibold text-sm md:text-base">具体支持需求</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="hover:bg-gray-50">
+                            <td class="px-3 py-2 md:px-4 md:py-3 border border-gray-200">
+                                <span class="priority-tag bg-red-500 text-white">P0（最高）</span>
+                            </td>
+                            <td class="px-3 py-2 md:px-4 md:py-3 border border-gray-200 font-medium text-sm md:text-base">业务方向转型决策</td>
+                            <td class="px-3 py-2 md:px-4 md:py-3 border border-gray-200 text-gray-600 text-sm md:text-base">在解决资质问题前，论文业务需要停滞，小红书平台或可<b>转向有资质的档案服务业务</b>，需领导拍板，明确半年主推方向。</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="px-3 py-2 md:px-4 md:py-3 border border-gray-200">
+                                <span class="priority-tag bg-orange-500 text-white">P1（高）</span>
+                            </td>
+                            <td class="px-3 py-2 md:px-4 md:py-3 border border-gray-200 font-medium text-sm md:text-base">主渠道身份认证与内容转型</td>
+                            <td class="px-3 py-2 md:px-4 md:py-3 border border-gray-200 text-gray-600 text-sm md:text-base">完成小红书等平台企业号认证，全面调整内容话术确保合规；需协调认证资质材料，内容方向彻底转型。</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="px-3 py-2 md:px-4 md:py-3 border border-gray-200">
+                                <span class="priority-tag bg-yellow-500 text-white">P2（中）</span>
+                            </td>
+                            <td class="px-3 py-2 md:px-4 md:py-3 border border-gray-200 font-medium text-sm md:text-base">新内容形式测试</td>
+                            <td class="px-3 py-2 md:px-4 md:py-3 border border-gray-200 text-gray-600 text-sm md:text-base">在抖音/视频号<b>尝试真人出镜拍摄小剧场短片</b>等软性内容提升信任度；需协调内部人员出镜。</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 第五板块：未来工作安排&目标 - 手机端优化内边距和字体 -->
+        <section class="bg-white rounded-xl shadow-md p-4 md:p-6 lg:p-8">
+            <h2 class="section-title text-xl md:text-2xl font-bold text-gray-800">五、未来规划：工作安排与核心目标</h2>
+            
+            <div class="mb-4 bg-blue-50 rounded-lg p-3 text-center text-gray-700 font-medium text-sm md:text-base">
+                核心思路：从“高风险、单渠道依赖”的粗放模式，向“合规、多渠道、重信任”的稳健运营模式转型
+            </div>
+
+            <div class="space-y-6">
+                <!-- 1. 年前具体工作安排 -->
+                <div>
+                    <h3 class="text-lg md:text-xl font-semibold text-gray-700 mb-3 flex items-center">
+                        <i class="fas fa-calendar-day mr-2 md:mr-3 text-blue-600"></i>1. 年前具体工作安排（含春节假期）
+                    </h3>
+                    <ul class="pl-5 md:pl-6 space-y-2 text-gray-600 list-disc text-sm md:text-base">
+                        <li>完成抖音、小红书、公众号等全平台内容库合规化排查与修改，下架/整改所有违规内容。</li>
+                        <li>依据新业务方向，储备春节期间轻互动型合规内容，保障假期内容稳定输出。</li>
+                        <li>协同网销部门完成年假期间宣传物料，已确定：新年祝福视频，待增加：新年海报等。</li>
+                    </ul>
+                </div>
+
+                <!-- 2. 短期工作目标（Q3-Q4）- 手机端1列布局 -->
+                <div>
+                    <h3 class="text-lg md:text-xl font-semibold text-gray-700 mb-3 flex items-center">
+                        <i class="fas fa-bullseye mr-2 md:mr-3 text-blue-600"></i>2. 短期工作目标
+                    </h3>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+                        <div class="bg-gray-50 rounded-lg p-3">
+                            <p class="font-medium text-gray-800 mb-1 text-sm md:text-base">渠道内容调整</p>
+                            <p class="text-gray-600 text-xs md:text-sm">70%运营精力投入合规内容测试与发布（小红书聚焦企业号合规内容，抖音/视频号发力知识分享型视频）。</p>
+                        </div>
+                        <div class="bg-gray-50 rounded-lg p-3">
+                            <p class="font-medium text-gray-800 mb-1 text-sm md:text-base">线索结构优化</p>
+                            <p class="text-gray-600 text-xs md:text-sm">将单一渠道线索占比降至50%以下，完成知乎/百家号/搜狐号/B站等1个新渠道的引流可行性测试。</p>
+                        </div>
+                        <div class="bg-gray-50 rounded-lg p-3">
+                            <p class="font-medium text-gray-800 mb-1 text-sm md:text-base">私域转化提升</p>
+                            <p class="text-gray-600 text-xs md:text-sm">及时跟进已提交至网销部线索，确保渠道-客户-网销部，整个交互流程及时高效。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. 长期工作方向 -->
+                <div>
+                    <h3 class="text-lg md:text-xl font-semibold text-gray-700 mb-3 flex items-center">
+                        <i class="fas fa-rocket mr-2 md:mr-3 text-blue-600"></i>3. 长期工作方向
+                    </h3>
+                    <ul class="pl-5 md:pl-6 space-y-2 text-gray-600 list-disc text-sm md:text-base">
+                        <li>
+                            <span class="font-medium text-gray-800">打造合规业务矩阵：</span>
+                            <p>建立2-3个稳定、合规、可持续推广的业务号，摆脱单一项目依赖。</p>
+                        </li>
+                        <li>
+                            <span class="font-medium text-gray-800">构建品牌信任体系：</span>
+                            <p>通过GEO策略（生成式体验优化），在各平台塑造“问题解决专家”的专业形象，弱化推销属性，通过增强AI内容引用，增加内容曝光。</p>
+                        </li>
+                        <li>
+                            <span class="font-medium text-gray-800">完善各平台合规认证：</span>
+                            <p>形成至少2个稳定获客渠道，打通“公域引流-私域承接-深度信任转化”的标准化流程，增强业务韧性。</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 总结致谢 -->
+            <div class="mt-6 pt-4 border-t border-gray-200 text-center">
+                <p class="text-gray-700 font-medium mb-1 text-sm md:text-base">总结：2026年是挑战与机遇并存的一年，核心工作围绕“风险应对+合规转型”展开</p>
+                <p class="text-gray-600 text-xs md:text-sm">感谢领导与各位工作伙伴的支持，后续将聚焦合规方向，推动新媒体运营工作稳健发展！</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 - 手机端优化内边距 -->
+    <footer class="bg-gray-800 text-white py-4">
+        <div class="container mx-auto px-4 text-center text-gray-400 text-xs md:text-sm">
+            <p>© 新媒体运营年终汇报</p>
+        </div>
+    </footer>
+
+    <!-- 图表初始化脚本 -->
+    <script>
+        // 数据源
+        const channel_data = {
+            "labels": ["小红书", "微信公众号", "微信视频号", "抖音"],
+            "leads": [42, 4, 7, 11],
+            "deals": [22, 1, 1, 6],
+            "amounts": [1660.0, 0.0, 250.0, 2200.0],
+            "conversion_rates": [52.4, 25.0, 14.3, 54.5],
+            "avg_prices": [75.0, 0.0, 250.0, 367.0]
+        };
+
+        const project_data = {
+            "labels": ["论文", "刷课", "实践报告", "网课", "大作业"],
+            "quantities": [5.0, 95.0, 1.0, 30.0, 1.0],
+            "amounts": [2050.0, 1360.0, 350.0, 300.0, 50.0],
+            "avg_prices": [410.0, 14.0, 350.0, 10.0, 50.0]
+        };
+
+        const time_data = {
+            "labels": ["2025-05", "2025-06", "2025-07", "2025-08", "2025-09", "2025-10", "2025-11", "2025-12", "2026-01"],
+            "leads": [7, 40, 2, 2, 7, 2, 1, 2, 1],
+            "deals": [5, 22, 0, 0, 1, 0, 1, 0, 1],
+            "amounts": [910.0, 1850.0, 0.0, 0.0, 500.0, 0.0, 500.0, 0.0, 350.0],
+            "conversion_rates": [71.4, 55.0, 0.0, 0.0, 14.3, 0.0, 100.0, 0.0, 100.0]
+        };
+
+        const lost_data = {
+            "labels": ["未通过好友申请", "觉得太贵了", "暂时不需要了", "考虑", "学生不急，后续跟进"],
+            "values": [4, 3, 2, 2, 1]
+        };
+
+        const key_metrics = {
+            "total_leads": 65,
+            "total_deals": 30,
+            "unfilled_leads": 6,
+            "conversion_rate": 46.2,
+            "total_amount": 4110.0,
+            "avg_price": 158.0,
+            "date_range": "2025-05-22 至 2026-01-28"
+        };
+
+        document.addEventListener('DOMContentLoaded', function() {
+            initContentOutputChart();
+            initEmbeddedCharts();
+        });
+
+        // 内容产出图表初始化
+        function initContentOutputChart() {
+            const ctx = document.getElementById('contentOutputChart').getContext('2d');
+            new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: ['视频', '图文', '口播脚本', '公众号推文', '宣传图片'],
+                    datasets: [{
+                        label: '年度产出数量',
+                        data: [215, 146, 134, 39, 48],
+                        backgroundColor: [
+                            'rgba(37, 99, 235, 0.7)',
+                            'rgba(59, 130, 246, 0.7)',
+                            'rgba(96, 165, 250, 0.7)',
+                            'rgba(147, 197, 253, 0.7)',
+                            'rgba(191, 219, 254, 0.7)'
+                        ],
+                        borderColor: [
+                            'rgba(37, 99, 235, 1)',
+                            'rgba(59, 130, 246, 1)',
+                            'rgba(96, 165, 250, 1)',
+                            'rgba(147, 197, 253, 1)',
+                            'rgba(191, 219, 254, 1)'
+                        ],
+                        borderWidth: 1
+                    }]
+                },
+                options: {
+                    indexAxis: 'y',
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            display: false
+                        },
+                        title: {
+                            display: true,
+                            text: '2025年度核心内容产出数量对比',
+                            font: {
+                                size: 14,
+                                weight: 'bold'
+                            },
+                            padding: {
+                                bottom: 15
+                            }
+                        }
+                    },
+                    scales: {
+                        x: {
+                            beginAtZero: true,
+                            title: {
+                                display: true,
+                                text: '产出数量',
+                                font: { size: 12 }
+                            },
+                            ticks: { font: { size: 10 } }
+                        },
+                        y: {
+                            title: {
+                                display: true,
+                                text: '内容类型',
+                                font: { size: 12 }
+                            },
+                            ticks: { font: { size: 10 } }
+                        }
+                    }
+                }
+            });
+        }
+
+        // 嵌入图表的初始化函数
+        function initEmbeddedCharts() {
+            // 通用数据标签样式配置
+            const commonDatalabelConfig = {
+                color: '#333',
+                font: {
+                    size: 10,
+                    weight: '500'
+                },
+                padding: 3
+            };
+
+            // 1. 渠道分析柱状图
+            const channelCtx = document.getElementById('channelChart').getContext('2d');
+            new Chart(channelCtx, {
+                type: 'bar',
+                data: {
+                    labels: channel_data.labels,
+                    datasets: [{
+                        label: '线索量',
+                        data: channel_data.leads,
+                        backgroundColor: 'rgba(59, 130, 246, 0.6)',
+                        borderColor: 'rgba(59, 130, 246, 1)',
+                        borderWidth: 1
+                    }, {
+                        label: '成交数',
+                        data: channel_data.deals,
+                        backgroundColor: 'rgba(16, 185, 129, 0.6)',
+                        borderColor: 'rgba(16, 185, 129, 1)',
+                        borderWidth: 1
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            position: 'top',
+                            padding: 5,
+                            labels: { font: { size: 10 } }
+                        },
+                        datalabels: {
+                            ...commonDatalabelConfig,
+                            anchor: 'end',
+                            align: 'top',
+                            formatter: (value) => value
+                        }
+                    },
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            grace: '10%',
+                            ticks: { font: { size: 10 } }
+                        },
+                        x: { ticks: { font: { size: 10 } } }
+                    }
+                },
+                plugins: [ChartDataLabels]
+            });
+
+            // 2. 未成交原因环形图
+            const lostCtx = document.getElementById('lostChart').getContext('2d');
+            new Chart(lostCtx, {
+                type: 'doughnut',
+                data: {
+                    labels: lost_data.labels,
+                    datasets: [{
+                        data: lost_data.values,
+                        backgroundColor: [
+                            'rgba(239, 68, 68, 0.8)',
+                            'rgba(245, 158, 11, 0.8)',
+                            'rgba(59, 130, 246, 0.8)',
+                            'rgba(16, 185, 129, 0.8)',
+                            'rgba(147, 51, 234, 0.8)'
+                        ],
+                        borderColor: [
+                            'rgba(239, 68, 68, 1)',
+                            'rgba(245, 158, 11, 1)',
+                            'rgba(59, 130, 246, 1)',
+                            'rgba(16, 185, 129, 1)',
+                            'rgba(147, 51, 234, 1)'
+                        ],
+                        borderWidth: 2
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    aspectRatio: 1.2,
+                    plugins: {
+                        legend: {
+                            position: 'bottom',
+                            padding: 5,
+                            labels: { font: { size: 9 } }
+                        },
+                        datalabels: {
+                            ...commonDatalabelConfig,
+                            color: '#333',
+                            font: {
+                                size: 9,
+                                weight: 'bold'
+                            },
+                            formatter: (value) => value
+                        }
+                    },
+                    cutout: '60%'
+                },
+                plugins: [ChartDataLabels]
+            });
+
+            // 3. 项目分析柱状图
+            const projectCtx = document.getElementById('projectChart').getContext('2d');
+            new Chart(projectCtx, {
+                type: 'bar',
+                data: {
+                    labels: project_data.labels,
+                    datasets: [{
+                        label: '成交单数',
+                        data: project_data.quantities,
+                        backgroundColor: 'rgba(147, 51, 234, 0.6)',
+                        borderColor: 'rgba(147, 51, 234, 1)',
+                        borderWidth: 1,
+                        yAxisID: 'y'
+                    }, {
+                        label: '成交金额',
+                        data: project_data.amounts,
+                        backgroundColor: 'rgba(239, 68, 68, 0.6)',
+                        borderColor: 'rgba(239, 68, 68, 1)',
+                        borderWidth: 1,
+                        yAxisID: 'y1'
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    interaction: {
+                        mode: 'index',
+                        intersect: false,
+                    },
+                    plugins: {
+                        datalabels: {
+                            ...commonDatalabelConfig,
+                            anchor: 'end',
+                            align: 'top',
+                            formatter: (value) => value
+                        },
+                        legend: { labels: { font: { size: 10 } } }
+                    },
+                    scales: {
+                        y: {
+                            type: 'linear',
+                            display: true,
+                            position: 'left',
+                            beginAtZero: true,
+                            title: {
+                                display: true,
+                                text: '成交单数',
+                                font: { size: 11 }
+                            },
+                            grace: '10%',
+                            ticks: { font: { size: 10 } }
+                        },
+                        y1: {
+                            type: 'linear',
+                            display: true,
+                            position: 'right',
+                            beginAtZero: true,
+                            title: {
+                                display: true,
+                                text: '成交金额 (元)',
+                                font: { size: 11 }
+                            },
+                            grid: {
+                                drawOnChartArea: false,
+                            },
+                            grace: '10%',
+                            ticks: { font: { size: 10 } }
+                        },
+                        x: { ticks: { font: { size: 10 } } }
+                    }
+                },
+                plugins: [ChartDataLabels]
+            });
+
+            // 4. 时间趋势折线图
+            const timeCtx = document.getElementById('timeChart').getContext('2d');
+            new Chart(timeCtx, {
+                type: 'line',
+                data: {
+                    labels: time_data.labels,
+                    datasets: [{
+                        label: '线索量',
+                        data: time_data.leads,
+                        borderColor: 'rgba(59, 130, 246, 1)',
+                        backgroundColor: 'rgba(59, 130, 246, 0.1)',
+                        borderWidth: 2,
+                        fill: true,
+                        tension: 0.4,
+                        pointRadius: 4,
+                        pointBackgroundColor: 'rgba(59, 130, 246, 1)'
+                    }, {
+                        label: '成交数',
+                        data: time_data.deals,
+                        borderColor: 'rgba(16, 185, 129, 1)',
+                        backgroundColor: 'rgba(16, 185, 129, 0.1)',
+                        borderWidth: 2,
+                        fill: true,
+                        tension: 0.4,
+                        pointRadius: 4,
+                        pointBackgroundColor: 'rgba(16, 185, 129, 1)'
+                    }, {
+                        label: '成交金额',
+                        data: time_data.amounts,
+                        borderColor: 'rgba(245, 158, 11, 1)',
+                        backgroundColor: 'rgba(245, 158, 11, 0.1)',
+                        borderWidth: 2,
+                        fill: true,
+                        tension: 0.4,
+                        yAxisID: 'y1',
+                        pointRadius: 4,
+                        pointBackgroundColor: 'rgba(245, 158, 11, 1)'
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    interaction: {
+                        mode: 'index',
+                        intersect: false,
+                    },
+                    plugins: {
+                        datalabels: {
+                            ...commonDatalabelConfig,
+                            anchor: 'end',
+                            align: 'top',
+                            formatter: (value) => value === 0 ? '' : value
+                        },
+                        legend: { labels: { font: { size: 10 } } }
+                    },
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            title: {
+                                display: true,
+                                text: '线索量/成交数',
+                                font: { size: 11 }
+                            },
+                            grace: '15%',
+                            ticks: { font: { size: 10 } }
+                        },
+                        y1: {
+                            type: 'linear',
+                            display: true,
+                            position: 'right',
+                            beginAtZero: true,
+                            title: {
+                                display: true,
+                                text: '成交金额 (元)',
+                                font: { size: 11 }
+                            },
+                            grid: {
+                                drawOnChartArea: false,
+                            },
+                            grace: '15%',
+                            ticks: { font: { size: 10 } }
+                        },
+                        x: { ticks: { font: { size: 10 } } }
+                    }
+                },
+                plugins: [ChartDataLabels]
+            });
+        }
+    </script>
+</body>
+</html>
